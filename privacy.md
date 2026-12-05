@@ -1,99 +1,102 @@
-**Privacy Policy**
+---
+title: Layover eSim Privacy Policy
+---
 
-This privacy policy applies to the MyeSIm app for mobile devices, together with any related services operated by Mekhak Ghapantsyan (collectively, the "Application"). Mekhak Ghapantsyan is hereby referred to as the "Service Provider".
+# Layover eSim Privacy Policy
 
-**Information Collection and Use**
+Effective date: December 5, 2026
 
-The Application collects information when you download and use it. This information may include information such as
+This privacy policy explains how the Layover eSim app for iPhone and its related services (together, "Layover eSim", "the app") handle your information. Layover eSim is operated by Mekhak Ghapantsyan ("we", "us"), who is responsible for your personal data.
 
-*   Your device's Internet Protocol address
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   your mobile operating system you use
+In short: we collect only what we need to sell you travel data plans, deliver your eSIM and help you when something goes wrong. We do not sell your data, we do not show ads, and we do not track you across other companies' apps or websites.
 
-**Cookies and tracking technologies**
+## Information we collect
 
-The Application or its third-party SDKs may use cookies, SDKs, pixels, and similar technologies to support functionality, analytics, or service delivery. Where required by applicable law, the Service Provider will obtain consent before using non-essential tracking technologies.
+**Information you give us**
 
-**Your Rights**
+- **Email address.** Used to sign in, to send your receipts and order emails, and to let you get your plans back on a new phone. If you use Sign in with Apple, we receive the email address Apple shares with us, which may be a private relay address.
+- **Purchases and plans.** The destinations and plans you buy, order history, eSIM details (such as the ICCID and activation details needed to install your eSIM), data usage of your plans, and any credit or referral codes.
+- **Support conversations.** Messages you send us through in-app chat or email, and the support reference of the plan you ask about.
 
-You may request access to, correction of, or deletion of your personal data held by the Service Provider. To exercise these rights, or to withdraw consent where processing is based on consent, contact the Service Provider at mekhakghapantsyan@gmail.com.
+**Information created when you use the app**
 
-**Your California privacy rights (CCPA/CPRA)**
+- **Account ID** that identifies your Layover eSim account.
+- **App install ID and push notification token**, so we can send you alerts such as "80% of your data used" or "your plan expires in 24 hours", and replies from support.
+- **Basic technical information** that our servers receive whenever the app connects, such as IP address, app version and iOS version. We use it to run the service, keep it secure and fix problems.
+- **Anonymous usage information**, only if "Share anonymous usage" is on in Account. You can turn it off at any time.
 
-If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information, and the right to non-discrimination for exercising these rights. To exercise your CCPA/CPRA rights, contact the Service Provider at mekhakghapantsyan@gmail.com.
+**Payment information**
 
-The Service Provider may use the information you provide to send important information, required notices, and, where permitted by law, marketing communications.
+Card and Apple Pay payments are handled by Stripe. Your card number is entered into Stripe's own secure form and goes directly to Stripe; it never reaches our servers. We receive only a payment reference, the payment result and basic details such as the card brand and last four digits.
 
-For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information, including but not limited to mekhakghapantsyan@gmail.com. The information the Service Provider requests will be retained and used as described in this privacy policy.
+We do not collect your location, contacts, photos or the content of your other apps.
 
-**Third Party Access**
+## How we use your information
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+We use your information to:
 
-**International Data Transfers**
+- create and manage your account and sign you in;
+- process payments, deliver your eSIM and show your plans and data usage;
+- send receipts, service notices and the notifications you allow;
+- answer your support requests;
+- prevent fraud and abuse and keep the service secure;
+- improve the app, using anonymous usage information where you allow it;
+- comply with legal, tax and accounting obligations.
 
-The Service Provider or its third-party service providers may transfer personal data to countries outside your country of residence, including outside the European Economic Area (EEA). Where applicable law requires safeguards for international transfers, the Service Provider will use appropriate mechanisms.
+Where the GDPR applies, we rely on these legal bases: performing our contract with you (account, purchases, eSIM delivery, support), our legitimate interests (security, fraud prevention, improving the service), your consent (push notifications and anonymous usage information), and legal obligations (for example keeping invoices).
 
-*   Standard Contractual Clauses (SCCs) approved by the European Commission
-*   Adequacy decisions or other legally recognized transfer mechanisms
-*   Your consent, where required and legally permitted
+## Who we share it with
 
-Data protection laws in other countries may differ from those in your jurisdiction. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.
+We share information only with providers that help us run Layover eSim, and only what they need:
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+- **Stripe** — payment processing.
+- **Apple** — Sign in with Apple, Apple Pay and push notification delivery.
+- **Our eSIM network partners** — to issue your eSIM and provide mobile data in the countries you travel to.
+- **Our hosting and email providers** — to run our servers and send emails.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.
+These providers act on our instructions and may not use your information for their own purposes, except where they are independently required to by law (for example, payment providers' anti-fraud duties). We may also disclose information when required by law, or when necessary to protect our rights, your safety or the safety of others.
 
-**Opt-Out Rights**
+We do not sell or rent your personal information, and we do not share it for cross-context behavioral advertising.
 
-You can stop further collection of information from your mobile device by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
+## International transfers
 
-To request deletion of your personal data, to withdraw consent, or to exercise any of your rights, contact the Service Provider at mekhakghapantsyan@gmail.com.
+Our providers may process your information outside your country, including outside the European Economic Area. Where required, we use appropriate safeguards such as the European Commission's Standard Contractual Clauses.
 
-**Data Retention Policy**
+## How long we keep it
 
-The Service Provider retains personal data based on its necessity for the stated purposes:
+- **Account information** is kept while you have an account. When you delete your account, we delete or anonymize it within 30 days.
+- **Order and payment records** are kept for as long as tax and accounting law requires (typically up to 7 years), even after account deletion.
+- **Support conversations** are kept for up to 24 months after the conversation ends.
+- **Technical logs** are kept for up to 90 days.
+- **Anonymous, aggregated data** may be kept indefinitely because it no longer identifies you.
 
-*   User Provided Data: Retained for the duration of your use of the Application plus 12 months thereafter, unless longer retention is required by law
-*   Automatically Collected Data: Retained for up to 24 months from collection, unless longer retention is required for legal compliance
-*   Aggregated and Anonymized Data: Retained indefinitely as it no longer identifies you
-*   Data required for legal compliance: Retained as long as required by applicable law
+## Your choices and rights
 
-You may request deletion of your personal data, subject to any legal obligation to retain it. If you want the Service Provider to delete User Provided Data submitted through the Application, please contact them at mekhakghapantsyan@gmail.com. Please note that some User Provided Data may be required for the Application to function properly.
+- **Delete your account** at any time in the app under Account › Delete my account, or by emailing us.
+- **Notifications** can be turned off in the iPhone Settings app.
+- **Anonymous usage** sharing can be turned off in Account.
 
-**Children**
+Depending on where you live, you may have the right to access, correct, delete or export your personal data, to object to or restrict certain processing, and to withdraw consent at any time. If you are in the EU or UK, you can also complain to your local data protection authority.
 
-The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit data from children or market the Application to them.
+**California residents (CCPA/CPRA):** you have the right to know what personal information we collect, to request its deletion or correction, and not to be discriminated against for using these rights. We do not sell or share personal information as those terms are defined in California law.
 
-The Service Provider does not knowingly collect personally identifiable information from children. The Service Provider encourages all children to never submit any personally identifiable information through the Application and/or Services. The Service Provider encourages parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to the Service Provider through the Application and/or Services, please contact the Service Provider so that they will be able to take the necessary actions. If you are under 16 years of age, your parent or guardian must provide consent on your behalf where permitted by law.
+To use any of these rights, email us at the address below. We will respond within the time required by law.
 
-**Security**
+## Children
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+Layover eSim is not intended for children under 16, and we do not knowingly collect personal information from them. If you believe a child has given us personal information, contact us and we will delete it.
 
-**Data Breach Notification**
+## Security
 
-If a data breach occurs that affects your personal data, the Service Provider will notify you in accordance with applicable legal requirements, including, where required, providing information about the nature of the breach and the steps being taken to address it.
+We protect your information with encryption in transit, access controls and secure storage. Sign-in tokens are kept in the iPhone's Keychain. No method of transmission or storage is completely secure, but we work to protect your data and will notify you of a data breach affecting you where the law requires it.
 
-**Changes**
+## Changes to this policy
 
-The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.
+We may update this policy from time to time. We will post the new version on this page with a new effective date, and tell you in the app or by email about significant changes.
 
-Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at mekhakghapantsyan@gmail.com.
+## Contact us
 
-This privacy policy is effective as of 2026-10-15
+Questions or requests about your privacy:
 
-**Your Consent**
-
-Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.
-
-**Contact Us**
-
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at mekhakghapantsyan@gmail.com.
-
-* * *
-
-<span>This privacy policy page was generated by</span> [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Mekhak Ghapantsyan (Layover eSim)
+Email: mekhakghapantsyan@gmail.com
